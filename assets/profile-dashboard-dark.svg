@@ -13,13 +13,13 @@
 <text x="315" y="163" class="value" text-anchor="end">54</text>
 <circle cx="48" cy="194" r="4" fill="#6EC6B7"/>
 <text x="65" y="200" class="label" >Commits</text>
-<text x="315" y="200" class="value" text-anchor="end">7,955</text>
+<text x="315" y="200" class="value" text-anchor="end">7,995</text>
 <circle cx="48" cy="231" r="4" fill="#EAA07F"/>
 <text x="65" y="237" class="label" >Active repositories</text>
 <text x="315" y="237" class="value" text-anchor="end">22</text>
 <circle cx="48" cy="268" r="4" fill="#E9C965"/>
 <text x="65" y="274" class="label" >Active days</text>
-<text x="315" y="274" class="value" text-anchor="end">207</text>
+<text x="315" y="274" class="value" text-anchor="end">208</text>
 <circle cx="449" cy="202" r="70" fill="#202B3C"/><g fill="none" stroke="#B39DDF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M430 183L409 202L430 221M468 183L489 202L468 221M458 170L440 234"/></g>
 <rect x="608" y="16" width="576" height="334" rx="18" fill="none" stroke="#303B4B"/>
 <text x="633" y="59" class="title" >Languages by Repository</text>
@@ -61,35 +61,35 @@
 <text x="885" y="289" class="sub" text-anchor="end">20.4%</text>
 <text x="1030" y="218" class="value" text-anchor="middle">54</text>
 <circle cx="438" cy="563" r="84" fill="none" stroke="#202B3C" stroke-width="31"/>
-<circle cx="438" cy="563" r="84" fill="none" stroke="#EAA07F" stroke-width="31" stroke-dasharray="454.0313 73.7563" stroke-dashoffset="0.0000" transform="rotate(-90 438 563)"><title>Rust: 86.5%</title></circle>
+<circle cx="438" cy="563" r="84" fill="none" stroke="#EAA07F" stroke-width="31" stroke-dasharray="453.9917 73.7959" stroke-dashoffset="0.0000" transform="rotate(-90 438 563)"><title>Rust: 86.5%</title></circle>
 <rect x="42" y="465" width="11" height="11" rx="3" fill="#EAA07F"/>
 <text x="62" y="477" class="label" >Rust</text>
 <text x="293" y="477" class="sub" text-anchor="end">86.5%</text>
-<circle cx="438" cy="563" r="84" fill="none" stroke="#6EC6B7" stroke-width="31" stroke-dasharray="27.2896 500.4979" stroke-dashoffset="-456.5313" transform="rotate(-90 438 563)"><title>Python: 5.6%</title></circle>
+<circle cx="438" cy="563" r="84" fill="none" stroke="#6EC6B7" stroke-width="31" stroke-dasharray="27.1406 500.6470" stroke-dashoffset="-456.4917" transform="rotate(-90 438 563)"><title>Python: 5.6%</title></circle>
 <rect x="42" y="492" width="11" height="11" rx="3" fill="#6EC6B7"/>
 <text x="62" y="504" class="label" >Python</text>
 <text x="293" y="504" class="sub" text-anchor="end">5.6%</text>
-<circle cx="438" cy="563" r="84" fill="none" stroke="#79ACE8" stroke-width="31" stroke-dasharray="19.5934 508.1941" stroke-dashoffset="-486.3209" transform="rotate(-90 438 563)"><title>TypeScript: 4.2%</title></circle>
+<circle cx="438" cy="563" r="84" fill="none" stroke="#79ACE8" stroke-width="31" stroke-dasharray="19.4829 508.3047" stroke-dashoffset="-486.1323" transform="rotate(-90 438 563)"><title>TypeScript: 4.2%</title></circle>
 <rect x="42" y="519" width="11" height="11" rx="3" fill="#79ACE8"/>
 <text x="62" y="531" class="label" >TypeScript</text>
 <text x="293" y="531" class="sub" text-anchor="end">4.2%</text>
-<circle cx="438" cy="563" r="84" fill="none" stroke="#EAA07F" stroke-width="31" stroke-dasharray="7.3877 520.3999" stroke-dashoffset="-508.4143" transform="rotate(-90 438 563)"><title>Java: 1.6%</title></circle>
+<circle cx="438" cy="563" r="84" fill="none" stroke="#EAA07F" stroke-width="31" stroke-dasharray="7.6874 520.1002" stroke-dashoffset="-508.1152" transform="rotate(-90 438 563)"><title>Java: 1.7%</title></circle>
 <rect x="42" y="546" width="11" height="11" rx="3" fill="#EAA07F"/>
 <text x="62" y="558" class="label" >Java</text>
-<text x="293" y="558" class="sub" text-anchor="end">1.6%</text>
-<circle cx="438" cy="563" r="84" fill="none" stroke="#E9C965" stroke-width="31" stroke-dasharray="4.5680 523.2196" stroke-dashoffset="-517.1058" transform="rotate(-90 438 563)"><title>JavaScript: 1.0%</title></circle>
+<text x="293" y="558" class="sub" text-anchor="end">1.7%</text>
+<circle cx="438" cy="563" r="84" fill="none" stroke="#E9C965" stroke-width="31" stroke-dasharray="4.5451 523.2425" stroke-dashoffset="-517.1592" transform="rotate(-90 438 563)"><title>JavaScript: 1.0%</title></circle>
 <rect x="42" y="573" width="11" height="11" rx="3" fill="#E9C965"/>
 <text x="62" y="585" class="label" >JavaScript</text>
 <text x="293" y="585" class="sub" text-anchor="end">1.0%</text>
-<circle cx="438" cy="563" r="84" fill="none" stroke="#E69BBB" stroke-width="31" stroke-dasharray="3.3273 524.4603" stroke-dashoffset="-522.4798" transform="rotate(-90 438 563)"><title>Kotlin: 0.7%</title></circle>
+<circle cx="438" cy="563" r="84" fill="none" stroke="#E69BBB" stroke-width="31" stroke-dasharray="3.3106 524.4769" stroke-dashoffset="-522.5064" transform="rotate(-90 438 563)"><title>Kotlin: 0.7%</title></circle>
 <rect x="42" y="600" width="11" height="11" rx="3" fill="#E69BBB"/>
 <text x="62" y="612" class="label" >Kotlin</text>
 <text x="293" y="612" class="sub" text-anchor="end">0.7%</text>
-<circle cx="438" cy="563" r="84" fill="none" stroke="#AEBACD" stroke-width="31" stroke-dasharray="1.1843 526.6033" stroke-dashoffset="-526.3943" transform="rotate(-90 438 563)"><title>Other: 0.3%</title></circle>
+<circle cx="438" cy="563" r="84" fill="none" stroke="#AEBACD" stroke-width="31" stroke-dasharray="1.1784 526.6092" stroke-dashoffset="-526.4013" transform="rotate(-90 438 563)"><title>Other: 0.3%</title></circle>
 <rect x="42" y="627" width="11" height="11" rx="3" fill="#AEBACD"/>
 <text x="62" y="639" class="label" >Other</text>
 <text x="293" y="639" class="sub" text-anchor="end">0.3%</text>
-<text x="438" y="568" class="value" text-anchor="middle">7955</text>
+<text x="438" y="568" class="value" text-anchor="middle">7995</text>
 <path d="M654 639.0h495" stroke="#283443"/>
 <text x="645" y="643.0" class="sub" text-anchor="end">0</text>
 <path d="M654 600.0h495" stroke="#283443"/>
@@ -100,11 +100,11 @@
 <text x="645" y="526.0" class="sub" text-anchor="end">675</text>
 <path d="M654 483.0h495" stroke="#283443"/>
 <text x="645" y="487.0" class="sub" text-anchor="end">900</text>
-<rect x="657.00" y="497.56" width="14.62" height="141.44" rx="3" fill="#85C7B0"><title>00:00: 816 commits</title></rect>
-<rect x="677.62" y="516.45" width="14.62" height="122.55" rx="3" fill="#85C7B0"><title>01:00: 707 commits</title></rect>
-<rect x="698.25" y="513.85" width="14.62" height="125.15" rx="3" fill="#85C7B0"><title>02:00: 722 commits</title></rect>
-<rect x="718.88" y="519.05" width="14.62" height="119.95" rx="3" fill="#85C7B0"><title>03:00: 692 commits</title></rect>
-<rect x="739.50" y="554.24" width="14.62" height="84.76" rx="3" fill="#85C7B0"><title>04:00: 489 commits</title></rect>
+<rect x="657.00" y="497.04" width="14.62" height="141.96" rx="3" fill="#85C7B0"><title>00:00: 819 commits</title></rect>
+<rect x="677.62" y="515.76" width="14.62" height="123.24" rx="3" fill="#85C7B0"><title>01:00: 711 commits</title></rect>
+<rect x="698.25" y="511.25" width="14.62" height="127.75" rx="3" fill="#85C7B0"><title>02:00: 737 commits</title></rect>
+<rect x="718.88" y="516.45" width="14.62" height="122.55" rx="3" fill="#85C7B0"><title>03:00: 707 commits</title></rect>
+<rect x="739.50" y="554.07" width="14.62" height="84.93" rx="3" fill="#85C7B0"><title>04:00: 490 commits</title></rect>
 <rect x="760.12" y="591.33" width="14.62" height="47.67" rx="3" fill="#85C7B0"><title>05:00: 275 commits</title></rect>
 <rect x="780.75" y="604.51" width="14.62" height="34.49" rx="3" fill="#85C7B0"><title>06:00: 199 commits</title></rect>
 <rect x="801.38" y="622.53" width="14.62" height="16.47" rx="3" fill="#85C7B0"><title>07:00: 95 commits</title></rect>
@@ -123,12 +123,12 @@
 <rect x="1069.50" y="608.15" width="14.62" height="30.85" rx="3" fill="#85C7B0"><title>20:00: 178 commits</title></rect>
 <rect x="1090.12" y="593.07" width="14.62" height="45.93" rx="3" fill="#85C7B0"><title>21:00: 265 commits</title></rect>
 <rect x="1110.75" y="571.23" width="14.62" height="67.77" rx="3" fill="#85C7B0"><title>22:00: 391 commits</title></rect>
-<rect x="1131.38" y="543.32" width="14.62" height="95.68" rx="3" fill="#85C7B0"><title>23:00: 552 commits</title></rect>
+<rect x="1131.38" y="542.97" width="14.62" height="96.03" rx="3" fill="#85C7B0"><title>23:00: 554 commits</title></rect>
 <text x="664.3125" y="662" class="sub" text-anchor="middle">0</text>
 <text x="788.0625" y="662" class="sub" text-anchor="middle">6</text>
 <text x="911.8125" y="662" class="sub" text-anchor="middle">12</text>
 <text x="1035.5625" y="662" class="sub" text-anchor="middle">18</text>
 <text x="1138.6875" y="662" class="sub" text-anchor="middle">23</text>
 <text x="1149" y="684" class="sub" text-anchor="end">hour of day</text>
-<text x="1184" y="722" class="sub" text-anchor="end">Data: 2025-12-04 — 2026-12-04 / KST</text>
+<text x="1184" y="722" class="sub" text-anchor="end">Data: 2025-12-05 — 2026-12-05 / KST</text>
 </svg>
